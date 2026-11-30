@@ -651,6 +651,11 @@ export default function App() {
               </p>
             </div>
 
+            {/* Pixel Cat Robot inside Magic Converter section */}
+            <div className="my-6">
+              <PixelCatRobot />
+            </div>
+
             {/* Input Card */}
             <div className="bg-[#98ABEE]/15 border border-[#98ABEE]/40 rounded-3xl p-6 sm:p-8 space-y-6 shadow-2xl">
               
