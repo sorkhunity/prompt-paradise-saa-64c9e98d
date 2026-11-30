@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from "react";
 import { MessageSquare, Sparkles, Settings, X, Send, Bot, Cat, Palette, Smile, Heart, Zap, RefreshCw, Check, HelpCircle } from "lucide-react";
+import userPhoto_a046a190c965409470ea5c_1 from "../assets/user-image-ac59d8fd73a046a190c965409470ea5c-1";
 
 interface PixelCatConfig {
   bodyColor: string;
@@ -148,18 +149,7 @@ export function PixelCatRobot() {
         >
           <div className="relative w-10 h-10 rounded-xl bg-[#201658] border border-[#98ABEE]/50 flex items-center justify-center overflow-hidden shadow-inner">
             {/* Mini Pixel Cat Face SVG */}
-            <svg viewBox="0 0 24 24" className="w-7 h-7" fill="none" xmlns="http://www.w3.org/2000/svg">
-              {/* Ears */}
-              <path d="M4 8L7 3L10 8H4Z" fill={config.bodyColor} />
-              <path d="M14 8L17 3L20 8H14Z" fill={config.bodyColor} />
-              {/* Head */}
-              <rect x="3" y="7" width="18" height="14" rx="3" fill={config.bodyColor} />
-              {/* Eyes */}
-              <rect x="7" y="11" width="3" height="3" fill={config.eyeColor} />
-              <rect x="14" y="11" width="3" height="3" fill={config.eyeColor} />
-              {/* Nose & Whiskers */}
-              <rect x="11" y="15" width="2" height="2" fill="#F9E8C9" />
-            </svg>
+            <img src={userPhoto_a046a190c965409470ea5c_1} alt="Image" className="w-7 h-7 object-contain" />
             <span className="absolute -top-1 -right-1 w-3 h-3 bg-emerald-400 border-2 border-[#1D24CA] rounded-full animate-pulse" />
           </div>
 
