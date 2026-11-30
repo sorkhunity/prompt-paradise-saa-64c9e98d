@@ -23,7 +23,7 @@ export const MOCK_COURSES: Course[] = [
     level: "intermediate",
     progress: 30,
     description: "تسلط بر پارامترهای نوری، رنگ‌های سایبرپانک و ساخت کاراکترهای آینده‌نگرانه جذاب.",
-    instructor: "آرین راد"
+    instructor: "پردیس عطایی"
   },
   {
     id: "c3",
