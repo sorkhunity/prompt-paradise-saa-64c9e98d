@@ -9,7 +9,7 @@ import {
 import userImage1 from "./assets/user-image-078f5fb4522a4b5aaf6b3dd985eeca66-1";
 import userImageN from "./assets/user-image-5ff3dec49b074c0cb8af93fb8e5f1872-1";
 import { Course, Lesson, ViralPrompt, PricingPlan } from "./lib/types";
-import { PixelBackground } from "./components/PixelBackground";
+import { PixelCatRobot } from "./components/PixelCatRobot";
 
 export default function App() {
   const [currentTab, setCurrentTab] = useState<"dashboard" | "catalog" | "player" | "shrinker" | "gallery" | "pricing">("dashboard");
