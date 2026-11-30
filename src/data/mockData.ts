@@ -47,7 +47,7 @@ export const MOCK_COURSES: Course[] = [
     level: "beginner",
     progress: 10,
     description: "چگونه عکس‌های وسوسه‌انگیز و خوشمزه از غذاها بدون عکاسی حرفه‌ای بسازیم.",
-    instructor: "نیما شکوهی"
+    instructor: "پردیس عطایی"
   }
 ];
 
