@@ -11,7 +11,7 @@ export const MOCK_COURSES: Course[] = [
     level: "advanced",
     progress: 75,
     description: "یاد بگیرید چطور با پرامپت‌های کوتاه و کلمات کلیدی قدرتمند، تصاویر مد باکیفیت و ترند جهانی خلق کنید.",
-    instructor: "سارا مرادی"
+    instructor: "پردیس عطایی"
   },
   {
     id: "c2",
