@@ -35,7 +35,7 @@ export const MOCK_COURSES: Course[] = [
     level: "beginner",
     progress: 0,
     description: "راهنمای سریع تبدیل ایده خام به ریلزها و پست‌های با نرخ کلیک فوق‌العاده بالا.",
-    instructor: "راحیل کاظمی"
+    instructor: "پردیس عطایی"
   },
   {
     id: "c4",
