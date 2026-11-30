@@ -25,6 +25,12 @@ export default function App() {
   const [testBoxImage, setTestBoxImage] = useState("");
   const [isGeneratingImage, setIsGeneratingImage] = useState(false);
   const [copiedPromptId, setCopiedPromptId] = useState<string | null>(null);
+  const [toastMessage, setToastMessage] = useState<string | null>(null);
+
+  const showToast = (msg: string) => {
+    setToastMessage(msg);
+    setTimeout(() => setToastMessage(null), 3500);
+  };
 
   // Pricing state
   const [selectedPlan, setSelectedPlan] = useState<PricingPlan | null>(null);
