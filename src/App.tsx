@@ -1,3 +1,4 @@
+import OrganizationServices from "./components/OrganizationServices";
 import { coursesData, lessonsData, viralPromptsData, pricingPlans } from "./data/mockData";
 import React, { useState } from "react";
 import { 
@@ -218,7 +219,8 @@ export default function App() {
             </button>
           </div>
         )}
-      </header>
+      <OrganizationServices business={"۱. معرفی محصول:\n- پلتفرم Prompt Paradise ابزار Saa"} />
+</header>
 
       {/* Main Content Area */}
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
